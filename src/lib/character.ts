@@ -320,6 +320,7 @@ interface Item {
   name: string;
   description?: string;
   count?: number;
+  value?: number;
 }
 
 interface Attacks {

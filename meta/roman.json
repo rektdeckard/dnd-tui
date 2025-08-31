@@ -16,7 +16,7 @@
   "hitPoints": {
     "maximum": 51,
     "current": 13,
-    "temporary": 5
+    "temporary": 0
   },
   "hitDice": {
     "roll": {
